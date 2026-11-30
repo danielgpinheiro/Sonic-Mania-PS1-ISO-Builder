@@ -200,6 +200,7 @@ an unmodified console from a burned disc it needs the license sectors of a PlayS
 - **PS1 SDK**: psyqo / nugget (PCSX-Redux team, MIT); ps1-bare-metal by spicyjpeg (MIT); EASTL / EABase (BSD).
 - **Loading and memory-card icons**: author unknown.
 - PS1 port: the RSDKv5-ps1 project.
+- **QA testing:** [juiceala](https://retrogametalk.com/members/juiceala.27541/).
 
 ## Licenses
 
