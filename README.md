@@ -48,7 +48,7 @@ So everything is converted **once, on your computer**, into formats the PS1 hard
 
 Built from the known `Data.rsdk` **without** a license file and with the tool versions listed under
 [Requirements](#requirements) (checked with FFmpeg 9.0.2 and psxavenc v0.3.1-3-gf6757f8), the image is
-`SonicMania-PS1.bin` SHA-256 `09c0c7ee0e33a561e9021d5ca7a499a9d9f0f7362b4599de5d9b83936699c875`. Other versions of FFmpeg or psxavenc
+`SonicMania-PS1.bin` SHA-256 `38a26084a0b53562afcc32a9592ede039ab1df291947d75c9a70a43adcffde6d`. Other versions of FFmpeg or psxavenc
 may encode the audio slightly differently, which changes the hash but not the game. With a license file the license
 sectors differ, so the hash does too.
 

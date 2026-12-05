@@ -3,6 +3,23 @@
 Updates to the Sonic Mania PS1 ISO Builder, newest first. To get an update, rebuild your disc image with the new
 version of the builder (same steps as in the [README](README.md)).
 
+## Tester fixes: Puyo Puyo fight and Special Stage 4 (December 2026)
+
+Two bugs from the latest tester round are fixed.
+
+- **Ray and Mighty are visible in the Chemical Plant Act 2 boss fight.** In the Puyo Puyo match they were invisible.
+- **Special Stage 4's floor no longer flashes white.** At the start of the stage the floor showed white for a moment
+  before its colours appeared.
+
+Still being looked into (not reproduced yet; more details from testers will help): a crash when getting a 1-up and
+going Super at the same time, green lines in Chemical Plant Act 2, and missing floor in Special Stage 7.
+
+The title screen shows `v f8b4c09c`.
+
+Checked: the image's own byte-by-byte verification, the port's quick test tier and the new tests for both fixes.
+The image SHA-256 changes with this build:
+`38a26084a0b53562afcc32a9592ede039ab1df291947d75c9a70a43adcffde6d`.
+
 ## Press Garden at full speed, two background fixes (November 2026)
 
 Speed work in Press Garden, Flying Battery 2 and Hydrocity, and two fixes, on top of the previous image.
