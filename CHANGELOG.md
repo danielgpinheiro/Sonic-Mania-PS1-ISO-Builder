@@ -3,6 +3,27 @@
 Updates to the Sonic Mania PS1 ISO Builder, newest first. To get an update, rebuild your disc image with the new
 version of the builder (same steps as in the [README](README.md)).
 
+## Faster Oil Ocean 2, Studiopolis 1 and Press Garden 1 (December 2026)
+
+Speed work on top of the previous image. The numbers are scanlines of CPU time a frame, measured in DuckStation with a
+retail BIOS unless noted (262 is one 60 fps frame). None of it has been confirmed on a real console yet.
+
+- **The CPU no longer waits for the previous frame's drawing.** The list of drawing commands is now a ring: a new frame
+  is written while the GPU still draws the last one. In the busy scenes of Studiopolis 1 and Press Garden 1 that wait
+  cost about 40 to 56 scanlines a frame.
+- **Studiopolis Act 1:** the shop windows are drawn in one pass instead of row by row, and the city background is
+  skipped where solid walls and floors hide it. The slowest enclosed room measured went from 301 to 239, and 13 of the
+  14 places measured now run at 60 fps or practically so; the remaining one is at about 57. The picture is the same.
+- **Oil Ocean Act 2:** the smog's fade and its particles cost much less CPU time (about 282 to 219).
+- **Press Garden Act 1:** the previous two images were meant to skip background tiles hidden behind solid foreground, as
+  their notes said, but that part was missing from them by mistake. It is in this one. The picture is the same.
+
+The title screen shows `v f9ef7ccb`.
+
+Checked: the image's own byte-by-byte verification and the port's full test tier. The image SHA-256 changes with this
+build (FFmpeg 9.1):
+`405d828086e6a37a657784849ed60d2928671d2b2a43720963b2c0430d435aa9`.
+
 ## Tester fixes: Puyo Puyo fight and Special Stage 4 (December 2026)
 
 Two bugs from the latest tester round are fixed.

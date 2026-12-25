@@ -47,8 +47,8 @@ So everything is converted **once, on your computer**, into formats the PS1 hard
 - `output/SHA256SUMS`.
 
 Built from the known `Data.rsdk` **without** a license file and with the tool versions listed under
-[Requirements](#requirements) (checked with FFmpeg 9.0.2 and psxavenc v0.3.1-3-gf6757f8), the image is
-`SonicMania-PS1.bin` SHA-256 `38a26084a0b53562afcc32a9592ede039ab1df291947d75c9a70a43adcffde6d`. Other versions of FFmpeg or psxavenc
+[Requirements](#requirements) (checked with FFmpeg 9.1 and psxavenc v0.3.1-3-gf6757f8), the image is
+`SonicMania-PS1.bin` SHA-256 `405d828086e6a37a657784849ed60d2928671d2b2a43720963b2c0430d435aa9`. Other versions of FFmpeg or psxavenc
 may encode the audio slightly differently, which changes the hash but not the game. With a license file the license
 sectors differ, so the hash does too.
 
@@ -57,8 +57,12 @@ sectors, the file index, and every file against its source.
 
 ## What's new
 
-Every update is listed in [CHANGELOG.md](CHANGELOG.md). Latest (November 2026): **Press Garden at full
-speed** — the Act 1 paper-roller climb holds 60 fps (the rollers' paper drawn with two passes and no divots), Act 1's
+Every update is listed in [CHANGELOG.md](CHANGELOG.md). Latest (December 2026): **faster Oil Ocean 2,
+Studiopolis 1 and Press Garden 1** — the CPU no longer waits for the previous frame's drawing, Studiopolis 1 skips the
+background hidden behind solid walls, Oil Ocean 2's smog costs much less, and Press Garden 1 gets a speed-up the last
+two images were missing by mistake; title screen `v f9ef7ccb`. Before that: two tester fixes — Ray and Mighty visible in
+the Puyo Puyo fight, and Special Stage 4's floor no longer flashes white; title screen `v f8b4c09c`. Before that:
+**Press Garden at full speed** — the Act 1 paper-roller climb holds 60 fps (the rollers' paper drawn with two passes and no divots), Act 1's
 far background bands move at their own speeds again, and Act 2's wood chippers no longer erase other effects; Flying
 Battery 2 and Hydrocity a little faster; title screen `v a0773b05`. Before that: **Press Garden Act 1's paper
 rollers drawn faster** — their paper lines cost about 40 % less CPU, flat paper looks the same and sloped paper only
