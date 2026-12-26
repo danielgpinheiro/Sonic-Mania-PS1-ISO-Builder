@@ -48,7 +48,7 @@ So everything is converted **once, on your computer**, into formats the PS1 hard
 
 Built from the known `Data.rsdk` **without** a license file and with the tool versions listed under
 [Requirements](#requirements) (checked with FFmpeg 9.1 and psxavenc v0.3.1-3-gf6757f8), the image is
-`SonicMania-PS1.bin` SHA-256 `405d828086e6a37a657784849ed60d2928671d2b2a43720963b2c0430d435aa9`. Other versions of FFmpeg or psxavenc
+`SonicMania-PS1.bin` SHA-256 `b1a3961f6a82020cad618db1b7884d70d9c37da967220e29041375b58709db45`. Other versions of FFmpeg or psxavenc
 may encode the audio slightly differently, which changes the hash but not the game. With a license file the license
 sectors differ, so the hash does too.
 
@@ -57,7 +57,9 @@ sectors, the file index, and every file against its source.
 
 ## What's new
 
-Every update is listed in [CHANGELOG.md](CHANGELOG.md). Latest (December 2026): **faster Oil Ocean 2,
+Every update is listed in [CHANGELOG.md](CHANGELOG.md). Latest (December 2026): **faster Hydrocity and
+Press Garden 2** — the rippling water, the backgrounds, the bubbles, the whirlpool, the belts and the fans cost much less CPU
+time, with the same picture; title screen `v eceac85f`. Before that: **faster Oil Ocean 2,
 Studiopolis 1 and Press Garden 1** — the CPU no longer waits for the previous frame's drawing, Studiopolis 1 skips the
 background hidden behind solid walls, Oil Ocean 2's smog costs much less, and Press Garden 1 gets a speed-up the last
 two images were missing by mistake; title screen `v f9ef7ccb`. Before that: two tester fixes — Ray and Mighty visible in

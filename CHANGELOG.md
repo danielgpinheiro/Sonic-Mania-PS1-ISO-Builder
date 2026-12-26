@@ -3,6 +3,29 @@
 Updates to the Sonic Mania PS1 ISO Builder, newest first. To get an update, rebuild your disc image with the new
 version of the builder (same steps as in the [README](README.md)).
 
+## Faster Hydrocity and Press Garden 2 (December 2026)
+
+Speed work on top of the previous image, with the same picture. The numbers are scanlines of CPU time a frame, measured
+in DuckStation with a retail BIOS (262 is one 60 fps frame). None of it has been confirmed on a real console yet.
+
+- **Hydrocity Act 1:** about 326 to 228 on average over 71 places; 59 of them now fit in a 60 fps frame. The heaviest
+  place went from 583 to 369.
+- **Hydrocity Act 2:** about 394 to 207 on average over 73 places; 64 of them now fit. The heaviest place went from 535
+  to 303.
+- **Where it comes from:** the rippling water and the backgrounds are drawn from what the previous frames already
+  prepared, background hidden behind solid walls is skipped, and the bubbles, Act 2's whirlpool, the conveyor belts and
+  the fans cost much less.
+- **Press Garden Act 2:** about 282 to 256 on average, by skipping the background behind solid foreground.
+
+Still below 60 fps: a few busy places in both Hydrocity acts, mostly with many bubbles, and some of Press Garden Act 2.
+
+The title screen shows `v eceac85f`.
+
+Checked: the image's own byte-by-byte verification, the port's test tier, and thousands of frames compared with the
+older drawing (no pixel different). The two Hydrocity boss fights were not checked separately. The image SHA-256
+changes with this build (FFmpeg 9.1):
+`b1a3961f6a82020cad618db1b7884d70d9c37da967220e29041375b58709db45`.
+
 ## Faster Oil Ocean 2, Studiopolis 1 and Press Garden 1 (December 2026)
 
 Speed work on top of the previous image. The numbers are scanlines of CPU time a frame, measured in DuckStation with a
